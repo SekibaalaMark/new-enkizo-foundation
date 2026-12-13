@@ -7,6 +7,7 @@
 const translations = {
     en: {
         'donate-btn': 'DONATE',
+        'scroll-top-label': 'Back to top',
         'nav-about': 'About us',
         'sub-about': 'About us',
         'sub-goal': 'Mission',
@@ -176,6 +177,18 @@ const translations = {
         'story6-family': 'I come from a family of 7 children where I am the eldest \u2014 4 sisters and 3 boys. My mother is a peasant farmer and my dad is a casual construction worker. Our home is only one room with everything in it. My family struggles with paying school fees; we are always sent back home due to unpaid school dues, which has affected our studies. When I turned 14, I started doing casual labouring on construction sites to raise money to support our studies and put food on the table. I also started staying at neighbours\' and grandparents\' homes because I felt uncomfortable in one room with both parents. My dad drinks a lot and used to quarrel with mum every night. It was a miracle when Rev. Damalie and Uncle Paul were transferred to our village as our new church pastors. They were friendly and welcomed many youths into their home. I visited many times to have a good meal, and they always provided. I also slowly introduced my siblings to join them for a meal every Sunday. One day I decided to sleep at their home without asking, because I was homeless. They did not chase me away \u2014 and they still haven\'t. They even took me with them to their new home, and I am now a happy family member. I am happy to be part of the Zziwa Family (Yesu Foundation).',
         'story6-label-career': 'Career',
         'story6-career': 'I am currently in S.2 at Ordinary level of academics in Uganda. I love soccer and I want to become a professional construction engineer \u2014 to build my family a better house and support other families at a fair price.',
+        'story7-label-name': 'Name',
+        'story7-name': 'Sekibaala Mark',
+        'story7-label-preferred': 'Preferred Name',
+        'story7-preferred': 'Mark',
+        'story7-label-age': 'Age',
+        'story7-age': '23 years',
+        'story7-label-dob': 'Date of Birth',
+        'story7-dob': '08 / 10 / 2003',
+        'story7-label-family': 'Family',
+        'story7-family': 'My father has 11 children, 10 boys and 1 girl, with more than three wives. My father is a subsistence farmer and my mother is a vendor. I am my mother\'s first born and my father\'s second born. My parents separated when I was 13, and I grew up with my stepmother, who often told my father to stop paying my school fees. In high school I had nowhere to live near my school, yet I wanted to keep studying during the holidays to get good grades. So I went to Uncle Paul Zziwa\'s office and asked to live at his home during the holidays. He agreed, and while staying there I learnt a lot about Jesus Christ, about prayer and about living in harmony with others. Before I went back to school, Uncle Paul told me that I was now part of the family, and I have been in the care of the Zziwa Family ever since. With their support I completed my Advanced Level exams with very good results. The family has also played a significant role in my spiritual growth. I already considered myself a Christian, but their example and teaching, through prayer, Bible study and living out Christian values, gave me a deeper understanding of what it means to follow Jesus Christ. I also completed Confirmation classes in the Anglican Church, an important milestone in my spiritual journey.',
+        'story7-label-career': 'Career',
+        'story7-career': 'I am in my final year of a Bachelor\'s degree in Computer Science at Makerere University in Uganda. I want to become one of the best software and machine learning engineers in the world, and to help make the world a better place to live. I dream of working with technology companies such as Google, Amazon, Tesla and Microsoft, and I believe God will lead me there.',
         'stories-heading': 'News & Stories',
         'stories-text': 'Read inspiring stories and updates from students, mentors, and partners in Uganda.',
         'stories-section-title': 'Stories',
@@ -234,6 +247,7 @@ const translations = {
     },
     nl: {
         'donate-btn': 'DONEREN',
+        'scroll-top-label': 'Terug naar boven',
         'nav-about': 'Over ons',
         'sub-about': 'Over ons',
         'sub-goal': 'Missie',
@@ -403,6 +417,18 @@ const translations = {
         'story6-family': 'Ik kom uit een gezin van 7 kinderen en ben de oudste \u2014 4 zussen en 3 broers. Mijn moeder is een kleine boerin en mijn vader is een losse bouwvakker. Ons huis bestaat uit slechts \u00e9\u00e9n kamer met alles erin. Mijn familie heeft moeite met het betalen van schoolgeld; we worden altijd naar huis gestuurd vanwege achterstallige schoolkosten, wat onze studies heeft be\u00efnvloed. Toen ik 14 werd, begon ik los werk te doen op bouwplaatsen om geld in te zamelen voor onze studies en eten thuis. Ik begon ook bij buren en grootouders te verblijven omdat ik me niet prettig voelde in \u00e9\u00e9n kamer met beide ouders. Mijn vader drinkt veel en maakte elke nacht ruzie met mijn moeder. Het was een wonder toen ds. Damalie en oom Paul naar ons dorp werden overgeplaatst als nieuwe kerkpastors. Ze waren vriendelijk en verwelkomden veel jongeren in hun huis. Ik bezocht hen vaak voor een goede maaltijd en ze voorzagen altijd. Ik introduceerde ook langzamerhand mijn broers en zussen om elke zondag mee te eten. Op een dag besloot ik zonder te vragen bij hen te slapen, omdat ik dakloos was. Ze hebben me niet weggestuurd \u2014 en dat doen ze nog steeds niet. Ze namen me zelfs mee naar hun nieuwe huis en ik ben nu een gelukkig gezinslid. Ik ben blij deel uit te maken van de Zziwa Familie (Yesu Foundation).',
         'story6-label-career': 'Loopbaan',
         'story6-career': 'Ik zit momenteel in het 2e jaar van het gewoon secundair onderwijs in Oeganda. Ik hou van voetbal en wil professioneel bouwkundig ingenieur worden \u2014 om mijn familie een beter huis te bouwen en andere families te ondersteunen tegen een eerlijke prijs.',
+        'story7-label-name': 'Naam',
+        'story7-name': 'Sekibaala Mark',
+        'story7-label-preferred': 'Voorkeursnaam',
+        'story7-preferred': 'Mark',
+        'story7-label-age': 'Leeftijd',
+        'story7-age': '23 jaar',
+        'story7-label-dob': 'Geboortedatum',
+        'story7-dob': '08 / 10 / 2003',
+        'story7-label-family': 'Familie',
+        'story7-family': 'Mijn vader heeft 11 kinderen, 10 jongens en 1 meisje, bij meer dan drie vrouwen. Mijn vader is een kleinschalige boer en mijn moeder is verkoopster. Ik ben het eerste kind van mijn moeder en het tweede van mijn vader. Mijn ouders gingen uit elkaar toen ik 13 was, en ik groeide op bij mijn stiefmoeder, die vaak tegen mijn vader zei dat hij mijn schoolgeld niet meer moest betalen. Op de middelbare school had ik geen woonplek in de buurt van mijn school, terwijl ik in de vakanties wilde doorstuderen om goede cijfers te halen. Daarom ging ik naar het kantoor van oom Paul Zziwa en vroeg ik of ik in de vakanties bij hem thuis mocht wonen. Hij stemde toe, en tijdens mijn verblijf leerde ik veel over Jezus Christus, over bidden en over in harmonie samenleven met anderen. Voordat ik weer naar school ging, zei oom Paul dat ik nu bij de familie hoorde, en sindsdien zorgt de Zziwa Familie voor mij. Met hun steun heb ik mijn examens op Advanced Level met zeer goede resultaten afgerond. De familie heeft ook een belangrijke rol gespeeld in mijn geestelijke groei. Ik beschouwde mezelf al als christen, maar hun voorbeeld en onderwijs, door gebed, Bijbelstudie en het naleven van christelijke waarden, gaven mij een dieper begrip van wat het betekent om Jezus Christus te volgen. Ik heb ook de belijdeniscatechese in de Anglicaanse Kerk afgerond, een belangrijke mijlpaal in mijn geloofsreis.',
+        'story7-label-career': 'Loopbaan',
+        'story7-career': 'Ik zit in het laatste jaar van de bacheloropleiding Computer Science aan de Makerere University in Oeganda. Ik wil een van de beste software- en machinelearning-engineers ter wereld worden en eraan bijdragen dat de wereld een betere plek wordt om te leven. Ik droom ervan te werken met technologiebedrijven zoals Google, Amazon, Tesla en Microsoft, en ik geloof dat God mij daar zal brengen.',
         'stories-heading': 'Nieuws & Verhalen',
         'stories-text': 'Lees inspirerende verhalen en updates van studenten, mentoren en partners in Oeganda.',
         'stories-section-title': 'Verhalen',
@@ -480,6 +506,13 @@ function setLanguage(lang, force = false) {
         for (const [id, text] of Object.entries(dict)) {
             const el = document.getElementById(id);
             if (el) el.textContent = text;
+        }
+
+        // The back-to-top button shows an arrow, so only its labels are translated
+        const topBtn = document.getElementById('scroll-top-btn');
+        if (topBtn) {
+            topBtn.title = dict['scroll-top-label'];
+            topBtn.setAttribute('aria-label', dict['scroll-top-label']);
         }
     }
 }
