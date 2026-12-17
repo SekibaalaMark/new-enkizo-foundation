@@ -1,7 +1,7 @@
 // ============================================================
 // main.js
 // All UI behaviour: nav dropdowns, hamburger, donate button,
-// scroll-reveal, scroll-to-top, board flip cards, accordion.
+// scroll-reveal, scroll-to-top, accordion.
 // Requires translations.js to be loaded first (uses currentLang).
 // ============================================================
 
@@ -97,23 +97,6 @@
 
     btn.addEventListener('click', () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-})();
-
-// ── Board member flip cards ─────────────────────────────────
-(function () {
-    document.querySelectorAll('.board-card').forEach(card => {
-        card.setAttribute('tabindex', '0');
-        card.setAttribute('role', 'button');
-
-        card.addEventListener('click', () => card.classList.toggle('flipped'));
-
-        card.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                card.classList.toggle('flipped');
-            }
-        });
     });
 })();
 

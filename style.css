@@ -263,15 +263,6 @@ body {
     color: var(--beige);
 }
 
-.org-quote {
-    font-size: 1.3rem;
-    font-style: italic;
-    line-height: 1.7;
-    margin-top: 1rem;
-    opacity: 0.95;
-    font-weight: 500;
-}
-
 .org-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -308,6 +299,96 @@ body {
     color: var(--text-color);
 }
 
+/* How We Work: closing "heart of our approach" card */
+.wwd-core-card {
+    margin-top: 2.5rem;
+    margin-bottom: 0;
+    text-align: left;
+}
+
+.wwd-core-title {
+    font-size: 1.6rem;
+    line-height: 1.35;
+    color: var(--beige);
+    margin-bottom: 1.2rem;
+}
+
+.wwd-core-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.wwd-core-text {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    opacity: 0.95;
+}
+
+.wwd-core-text:last-child {
+    font-style: italic;
+    font-weight: 500;
+}
+
+/* Projects: story cards */
+.project-subtitle {
+    font-size: 1.5rem;
+    line-height: 1.35;
+    color: var(--primary-green);
+    margin-bottom: 1.2rem;
+}
+
+.project-photo {
+    margin: 2rem 0 0 0;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(49, 69, 40, 0.12);
+}
+
+.project-photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: 50% 60%;
+}
+
+/* News: story articles */
+.news-story-list {
+    list-style: none;
+    padding: 0;
+    margin: 0.4rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.news-story-list li {
+    position: relative;
+    padding-left: 1.5rem;
+    font-size: 1.2rem;
+    line-height: 1.7;
+    color: var(--text-color);
+}
+
+.news-story-list li::before {
+    content: "\2022";
+    position: absolute;
+    left: 0.2rem;
+    top: 0;
+    color: var(--primary-green);
+    font-weight: 700;
+}
+
+.news-story-list strong {
+    color: var(--primary-green);
+}
+
+.news-story-subheading {
+    margin-top: 0.8rem;
+    margin-bottom: 0;
+}
+
 /* Plans Section */
 .plans-section {
     padding: 2rem 2rem 5rem 2rem;
@@ -322,20 +403,6 @@ body {
     box-shadow: 0 8px 24px rgba(49, 69, 40, 0.08);
     margin-bottom: 2.5rem;
     text-align: left;
-}
-
-.plans-quote {
-    font-size: 1.25rem;
-    font-style: italic;
-    line-height: 1.7;
-    color: var(--text-color);
-    margin-bottom: 1.5rem;
-}
-
-.plans-subheading {
-    font-size: 1.35rem;
-    font-weight: 700;
-    color: var(--primary-green);
 }
 
 .plans-grid {
@@ -366,32 +433,6 @@ body {
     font-size: 1.35rem;
     color: var(--primary-green);
     font-weight: 700;
-}
-
-.pillar-list {
-    list-style-type: none;
-    padding-left: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0.8rem;
-}
-
-.pillar-list li {
-    font-size: 1.05rem;
-    line-height: 1.6;
-    color: var(--text-color);
-    position: relative;
-    padding-left: 1.5rem;
-}
-
-.pillar-list li::before {
-    content: "•";
-    color: var(--primary-green);
-    font-weight: bold;
-    font-size: 1.4rem;
-    position: absolute;
-    left: 0;
-    top: -0.1rem;
 }
 
 /* Responsive design */
@@ -477,10 +518,6 @@ body {
         padding: 1.5rem 1.25rem;
     }
 
-    .org-quote {
-        font-size: 1.1rem;
-    }
-
     .org-grid {
         grid-template-columns: 1fr;
     }
@@ -501,17 +538,33 @@ body {
         padding: 1.5rem 1rem 3rem 1rem;
     }
 
-    .plans-header-card {
-        padding: 1.5rem 1.25rem;
-        border-left-width: 4px;
+    .wwd-core-title {
+        font-size: 1.3rem;
     }
 
-    .plans-quote {
+    .wwd-core-text {
+        font-size: 1.02rem;
+    }
+
+    .project-subtitle {
+        font-size: 1.25rem;
+    }
+
+    .news-story-list li {
         font-size: 1.05rem;
     }
 
-    .plans-subheading {
-        font-size: 1.15rem;
+    .project-photo {
+        margin-top: 1.5rem;
+    }
+
+    .project-photo img {
+        aspect-ratio: 4 / 3;
+    }
+
+    .plans-header-card {
+        padding: 1.5rem 1.25rem;
+        border-left-width: 4px;
     }
 
     .plans-grid {
@@ -525,10 +578,6 @@ body {
     .pillar-title {
         font-size: 1.2rem;
     }
-
-    .pillar-list li {
-        font-size: 0.98rem;
-    }
 }
 
 /* ── Beneficiary Stories ── */
@@ -537,6 +586,7 @@ body {
     grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
     gap: 2rem;
     margin-top: 2.5rem;
+    align-items: start;
 }
 
 .story-card {
@@ -619,6 +669,10 @@ body {
     font-size: 1.05rem;
     line-height: 1.7;
     color: var(--text-color);
+}
+
+.story-text + .story-text {
+    margin-top: 0.85rem;
 }
 
 @media screen and (max-width: 768px) {
@@ -770,63 +824,36 @@ body {
 }
 
 .board-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    display: flex;
+    flex-direction: column;
     gap: 2rem;
 }
 
-/* Flip card */
+/* Board member profile card */
 .board-card {
-    perspective: 1000px;
-    height: 320px;
-    cursor: pointer;
-}
-
-.board-card-inner {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    transform-style: preserve-3d;
-    transition: transform 0.55s cubic-bezier(0.4, 0.2, 0.2, 1);
-}
-
-.board-card.flipped .board-card-inner {
-    transform: rotateY(180deg);
-}
-
-.board-card-front,
-.board-card-back {
-    position: absolute;
-    inset: 0;
-    backface-visibility: hidden;
-    -webkit-backface-visibility: hidden;
-    border-radius: 16px;
-    padding: 2rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    box-shadow: 0 8px 24px rgba(49, 69, 40, 0.1);
-}
-
-.board-card-front {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 2.5rem;
+    align-items: start;
     background-color: #ffffff;
     border: 1px solid rgba(49, 69, 40, 0.12);
     border-top: 5px solid var(--primary-green);
-    gap: 0.6rem;
+    border-radius: 16px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 24px rgba(49, 69, 40, 0.1);
 }
 
-.board-card-back {
-    background-color: var(--primary-green);
-    color: var(--beige);
-    transform: rotateY(180deg);
-    gap: 1rem;
+.board-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.4rem;
 }
 
 .board-avatar-wrap {
-    width: 80px;
-    height: 80px;
+    width: 140px;
+    height: 140px;
     border-radius: 50%;
     overflow: hidden;
     border: 3px solid var(--primary-green);
@@ -834,20 +861,8 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 0.5rem;
-}
-
-.board-avatar-placeholder {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.board-avatar-placeholder svg {
-    width: 72px;
-    height: 72px;
+    margin-bottom: 0.6rem;
+    flex-shrink: 0;
 }
 
 .board-avatar {
@@ -857,7 +872,7 @@ body {
 }
 
 .board-name {
-    font-size: 1.25rem;
+    font-size: 1.3rem;
     font-weight: 700;
     color: var(--primary-green);
 }
@@ -868,40 +883,16 @@ body {
     color: #57766a;
 }
 
-.board-flip-hint {
-    font-size: 0.85rem;
-    color: #8ca281;
-    margin-top: 0.3rem;
-    font-style: italic;
-}
-
-.board-name-back {
-    font-size: 1.2rem;
-    font-weight: 700;
-    color: var(--beige);
-}
-
 .board-bio {
-    font-size: 1rem;
-    line-height: 1.65;
-    opacity: 0.92;
-}
-
-.board-tags {
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
 }
 
-.board-tag {
-    background-color: rgba(245,245,220,0.18);
-    border: 1px solid rgba(245,245,220,0.35);
-    color: var(--beige);
-    border-radius: 20px;
-    padding: 0.3rem 0.9rem;
-    font-size: 0.85rem;
-    font-weight: 600;
+.board-bio-text {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--text-color);
 }
 
 /* ════════════════════════════════════════
@@ -1059,12 +1050,19 @@ body {
         padding: 1.5rem 1.25rem;
     }
 
-    .board-grid {
+    .board-card {
         grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1.5rem;
     }
 
-    .board-card {
-        height: 290px;
+    .board-avatar-wrap {
+        width: 120px;
+        height: 120px;
+    }
+
+    .board-bio-text {
+        font-size: 1rem;
     }
 
     .legal-section {
@@ -1162,6 +1160,30 @@ body {
     font-weight: 500;
     letter-spacing: 0.02em;
     text-align: right;
+}
+
+/* Contact details: two cards side by side, stacked on small screens */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.contact-grid .bank-details-card {
+    margin: 0;
+    max-width: none;
+}
+
+.contact-grid .bank-heading {
+    margin-bottom: 1.25rem;
+}
+
+.contact-grid .contact-info-card {
+    grid-column: 1 / -1;
+}
+
+.contact-grid .bank-intro {
+    margin-bottom: 0;
 }
 
 @media screen and (max-width: 560px) {

@@ -28,9 +28,9 @@
         <div class="nav-item">
             <button class="nav-btn" id="nav-about">About us</button>
             <div class="dropdown">
-                <a href="about.html#goal" id="sub-goal">Mission</a>
+                <a href="about.html#goal" id="sub-goal">Our Mission</a>
                 <a href="about.html#org" id="sub-org">Organization</a>
-                <a href="about.html#plans" id="sub-plans">Plans</a>
+                <a href="about.html#plans" id="sub-plans">Our Plans</a>
                 <a href="leadership.html#board" id="sub-leadership">Leadership & Foundation</a>
                 <a href="leadership.html#documents" id="sub-documents">Documents & Reports</a>
             </div>
@@ -46,7 +46,7 @@
             <button class="nav-btn" id="nav-participate">Participate</button>
             <div class="dropdown">
                 <a href="participate.html#one-time" id="sub-onetime">One-time Donation</a>
-                <a href="participate.html#donor" id="sub-donor">become a donor</a>
+                <a href="participate.html#donor" id="sub-donor">Become a Donor</a>
             </div>
         </div>
         <div class="nav-item">
@@ -58,7 +58,7 @@
             </div>
         </div>
         <div class="nav-item">
-            <a href="contact.html" class="nav-btn-link"><button class="nav-btn" id="nav-contact">Contact</button></a>
+            <a href="contact.html#contact-details" class="nav-btn-link"><button class="nav-btn" id="nav-contact">Contact</button></a>
         </div>
     </nav>
 
@@ -68,32 +68,39 @@
         </div>
     </main>
 
-    <section class="content-section" id="one-time">
+    <section class="goal-section" id="one-time">
         <div class="container">
-            <h2 id="onetime-heading">One-time Donation</h2>
-            <p id="onetime-text">Your one-time contribution directly supports student tuition and essential medical care.</p>
+            <div class="org-header-card">
+                <h2 id="participate-heading" class="section-title">How to Participate</h2>
+            </div>
 
-            <div class="bank-details-card reveal">
-                <h3 id="bank-heading" class="bank-heading">Bank Details</h3>
-                <p id="bank-intro" class="bank-intro">Transfer your donation directly to our account:</p>
-                <ul class="bank-list">
-                    <li class="bank-item">
-                        <span id="bank-label-iban" class="bank-label">IBAN</span>
-                        <span class="bank-value">NL18RABO 0172111196</span>
-                    </li>
-                    <li class="bank-item">
-                        <span id="bank-label-bic" class="bank-label">BIC / SWIFT</span>
-                        <span class="bank-value">RABONL2U</span>
-                    </li>
-                    <li class="bank-item">
-                        <span id="bank-label-kvk" class="bank-label">Chamber of Commerce (KVK)</span>
-                        <span class="bank-value">99520729</span>
-                    </li>
-                    <li class="bank-item">
-                        <span id="bank-label-rsin" class="bank-label">RSIN / ANBI</span>
-                        <span class="bank-value">869024668</span>
-                    </li>
-                </ul>
+            <div class="goal-card">
+                <h2 id="onetime-heading" class="section-title">One-time Donation</h2>
+                <div class="goal-content">
+                    <p id="onetime-text" class="goal-text">Has our work inspired you? Would you like to help us give these young people a strong foundation for a brighter future? We would be truly grateful for your support. Even a small contribution can make a world of difference in the life of a young person in Uganda.</p>
+                </div>
+                <div class="bank-details-card">
+                    <h3 id="bank-heading" class="bank-heading">Bank Details</h3>
+                    <p id="bank-intro" class="bank-intro">Transfer your donation directly to our account:</p>
+                    <ul class="bank-list">
+                        <li class="bank-item">
+                            <span id="bank-label-iban" class="bank-label">IBAN</span>
+                            <span class="bank-value">NL18RABO 0172111196</span>
+                        </li>
+                        <li class="bank-item">
+                            <span id="bank-label-bic" class="bank-label">BIC / SWIFT</span>
+                            <span class="bank-value">RABONL2U</span>
+                        </li>
+                        <li class="bank-item">
+                            <span id="bank-label-kvk" class="bank-label">Chamber of Commerce (KVK)</span>
+                            <span class="bank-value">99520729</span>
+                        </li>
+                        <li class="bank-item">
+                            <span id="bank-label-rsin" class="bank-label">RSIN / ANBI</span>
+                            <span class="bank-value">869024668</span>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </div>
     </section>
@@ -103,7 +110,29 @@
             <div class="goal-card">
                 <h2 id="donor-heading" class="section-title">Become a Donor</h2>
                 <div class="goal-content">
-                    <p id="donor-text" class="goal-text">Join our community of recurring sponsors and partners to ensure long-term sustainable impact.</p>
+                    <p id="donor-text" class="goal-text">Regular donations over the long term are essential to ensuring that these young people can complete their education. Will you become one of our regular supporters? Choose an amount that works for you and make a difference every month.</p>
+                </div>
+                <div class="bank-details-card">
+                    <h3 id="donor-bank-heading" class="bank-heading">Bank Details</h3>
+                    <p id="donor-bank-intro" class="bank-intro">Transfer your donation directly to our account:</p>
+                    <ul class="bank-list">
+                        <li class="bank-item">
+                            <span id="donor-bank-label-iban" class="bank-label">IBAN</span>
+                            <span class="bank-value">NL18RABO 0172111196</span>
+                        </li>
+                        <li class="bank-item">
+                            <span id="donor-bank-label-bic" class="bank-label">BIC / SWIFT</span>
+                            <span class="bank-value">RABONL2U</span>
+                        </li>
+                        <li class="bank-item">
+                            <span id="donor-bank-label-kvk" class="bank-label">Chamber of Commerce (KVK)</span>
+                            <span class="bank-value">99520729</span>
+                        </li>
+                        <li class="bank-item">
+                            <span id="donor-bank-label-rsin" class="bank-label">RSIN / ANBI</span>
+                            <span class="bank-value">869024668</span>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </div>
